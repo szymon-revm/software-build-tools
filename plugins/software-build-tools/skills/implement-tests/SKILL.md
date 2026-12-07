@@ -9,7 +9,7 @@ argument-hint: "[area to cover, optional]"
 
 The aim is to give an existing project a working test suite without changing how the application behaves.
 
-Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/standards.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`.
+Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/working-approach.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`. Apply the coding standards as set out in "Using the standards in other commands" in `${CLAUDE_PLUGIN_ROOT}/shared/coding-standards/stacks.md`.
 
 1. Check for existing tests: a test runner in the dependencies or config (for example Vitest, Jest, Playwright, pytest), a `test` script in `package.json`, and test files (`*.test.*`, `*.spec.*`, `tests/`, `__tests__/`).
 2. Report what was found in a few lines: the runner, the number of test files and which areas of the code have no tests.

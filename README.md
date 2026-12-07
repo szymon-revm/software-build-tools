@@ -54,12 +54,26 @@ The commands only run when you type them. Claude will not start a full productio
 - `logs/test-failures.log`: one line per failed test, with a UTC timestamp, the branch, the test name and a short reason. `logs/` is added to `.gitignore`.
 - `feature/`, `fix/` and `chore/` branches off `development`, merged back with Conventional Commits messages. Nothing is pushed or merged into `main` without your agreement.
 - `.github/workflows/ci.yml` from `full-production-build` or `setup-ci`.
+- `docs/coding-standards.md` and a short section in the project's `CLAUDE.md` from `full-production-build`, recording the stack and the coding standards chosen for the project.
 
-## Standards
+## Coding standards
 
-The coding standards the commands follow are in `plugins/software-build-tools/shared/standards.md`. If your project has its own CLAUDE.md, its rules take priority where the two differ.
+The predefined coding standards are in `plugins/software-build-tools/shared/coding-standards/`, one file per stack:
 
-The design skills named in the standards (ui-ux-pro-max, impeccable, shadcn, design-taste-frontend, frontend-design) are used only if you have them installed. They are not installed with this plugin.
+| File | Covers |
+|---|---|
+| `general.md` | Rules for every stack: readability, principles, naming, comments, structure, errors, dependencies |
+| `react-typescript.md` | Frontend: React with TypeScript, shadcn, Axios, components, hooks and services |
+| `node-typescript.md` | Backend: Node.js with TypeScript, controllers, services and repositories |
+| `python.md` | Python, used when asked |
+
+In `full-production-build`, once the plan is approved, Claude asks whether to use these standards, works out whether the project is frontend, backend, full stack or a script, and suggests a stack. You can accept the suggestion, pick an alternative or type your own. The chosen standards are copied into the project as `docs/coding-standards.md`, so they stay readable without the plugin, and every later command follows them without asking again.
+
+To add another language or framework, add a file to `coding-standards/` in the same format, then add it to the tables in `coding-standards/stacks.md`.
+
+The working approach the commands follow (which command fits which task, the design skills and the HubSpot rules) is in `shared/working-approach.md`. If your project has its own CLAUDE.md, its rules take priority where the two differ.
+
+The design skills named in the working approach (ui-ux-pro-max, impeccable, shadcn, design-taste-frontend, frontend-design) are used only if you have them installed. They are not installed with this plugin.
 
 ## Known issues
 

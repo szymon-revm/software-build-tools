@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Set up CI/CD
 
-Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/standards.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`.
+Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/working-approach.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`. Use the stack recorded in `docs/coding-standards.md`, or work it out from the project files.
 
 1. Confirm the project's build, lint, type-check and test commands run locally and pass. Do not write a pipeline for a failing build.
 2. Before adding a deploy step, ask whether the pipeline should deploy and, if so, where to. Use AskUserQuestion with the likely hosts (for example Vercel, Netlify, Azure, AWS) and "Not yet". If the answer is no or not yet, build and test only, and explain in the handover how a deploy job can be added later.
