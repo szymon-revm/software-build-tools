@@ -9,7 +9,7 @@ argument-hint: "[what to build]"
 
 The aim is a working result with the least overhead.
 
-Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/standards.md`. The stack, naming and implementation rules still apply.
+Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/working-approach.md`. Apply the coding standards as set out in "Using the standards in other commands" in `${CLAUDE_PLUGIN_ROOT}/shared/coding-standards/stacks.md`. The coding standards still apply in a quick build.
 
 - Do not load planning, TDD or review skills, and do not run the code-simplifier agent.
 - No git branches or commits unless asked. No test suite and no documentation beyond a short note on how to run it.

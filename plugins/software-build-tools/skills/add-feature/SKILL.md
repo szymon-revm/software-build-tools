@@ -7,7 +7,7 @@ argument-hint: "[feature to add]"
 
 # Add a feature
 
-Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/standards.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`.
+Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/working-approach.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`. Apply the coding standards as set out in "Using the standards in other commands" in `${CLAUDE_PLUGIN_ROOT}/shared/coding-standards/stacks.md`.
 
 1. Load superpowers:brainstorming and keep it to the feature's outcome and acceptance criteria.
 2. Create `feature/<feature-name>` from `development`.
