@@ -1,6 +1,6 @@
 {
-  "name": "revm-build-tools",
-  "description": "RevM build and test workflow commands for Claude Code",
+  "name": "software-build-tools",
+  "description": "Build and test workflow commands for Claude Code",
   "owner": {
     "name": "Szymon Osipowicz"
   },

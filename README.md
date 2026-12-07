@@ -1,4 +1,4 @@
-# RevM build tools
+# Software build tools
 
 A Claude Code plugin that gives you seven commands for building and testing software to a consistent standard: planning, tests first, feature branches, a test failure log and a CI/CD pipeline.
 
@@ -11,7 +11,7 @@ In a terminal:
 ```bash
 claude plugin marketplace add anthropics/claude-plugins-official
 claude plugin marketplace add szymon-revm/software-build-tools
-claude plugin install software-build-tools@revm-build-tools
+claude plugin install software-build-tools@software-build-tools
 ```
 
 Or inside a Claude Code session:
@@ -19,7 +19,7 @@ Or inside a Claude Code session:
 ```
 /plugin marketplace add anthropics/claude-plugins-official
 /plugin marketplace add szymon-revm/software-build-tools
-/plugin install software-build-tools@revm-build-tools
+/plugin install software-build-tools@software-build-tools
 ```
 
 The first line adds Anthropic's official marketplace. Claude Code usually adds it on its own the first time you open a session, so if it is already there the line does nothing. Without it, the dependencies below cannot install and `software-build-tools` will not load.
@@ -63,7 +63,7 @@ The design skills named in the standards (ui-ux-pro-max, impeccable, shadcn, des
 
 ## Known issues
 
-- If `claude plugin list` shows `software-build-tools` as "failed to load" with a dependency error, add the official marketplace (the first install line above), then run `claude plugin install software-build-tools@revm-build-tools` again.
+- If `claude plugin list` shows `software-build-tools` as "failed to load" with a dependency error, add the official marketplace (the first install line above), then run `claude plugin install software-build-tools@software-build-tools` again.
 - If you already have `superpowers` installed from a different marketplace, such as `superpowers-marketplace`, installing this plugin adds a second copy from the official marketplace. Uninstall the other copy to avoid duplicate skills.
 - If your organisation restricts which marketplaces you can add, an administrator needs to allow this one.
 
