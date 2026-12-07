@@ -1,0 +1,15 @@
+{
+  "name": "revm-build-tools",
+  "description": "RevM build and test workflow commands for Claude Code",
+  "owner": {
+    "name": "Szymon Osipowicz"
+  },
+  "allowCrossMarketplaceDependenciesOn": ["claude-plugins-official"],
+  "plugins": [
+    {
+      "name": "software-build-tools",
+      "source": "./plugins/software-build-tools",
+      "description": "Build and test commands: quick-build, standard-build, full-production-build, add-feature, setup-ci, implement-tests and run-tests"
+    }
+  ]
+}

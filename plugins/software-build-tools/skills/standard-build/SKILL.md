@@ -1,0 +1,19 @@
+---
+name: standard-build
+description: Standard build for a feature or screen across several files, with short planning, tests first, a feature branch and a final tidy-up.
+disable-model-invocation: true
+argument-hint: "[feature to build]"
+---
+
+# Standard build
+
+Before starting, read `${CLAUDE_PLUGIN_ROOT}/shared/standards.md` and `${CLAUDE_PLUGIN_ROOT}/shared/testing-and-git.md`.
+
+1. Load superpowers:brainstorming but keep it short: up to three questions on the outcome and constraints, no full spec.
+2. Create `feature/<name>` from `development`.
+3. Write tests for the feature first, run them and see them fail.
+4. Build until they pass. Log every failure in the test failure log.
+5. Use at most one design skill, chosen by the job.
+6. Run the code-simplifier agent once on the changed files, then re-run the tests.
+7. Confirm build, type-check, lint and tests pass. Commit and merge into `development` following the git conventions.
+8. Finish with the test report and a plain-English summary of what changed and why.

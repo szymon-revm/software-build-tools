@@ -1,0 +1,12 @@
+{
+  "name": "software-build-tools",
+  "version": "1.0.0",
+  "description": "Build and test commands: quick-build, standard-build, full-production-build, add-feature, setup-ci, implement-tests and run-tests",
+  "author": {
+    "name": "Szymon Osipowicz"
+  },
+  "dependencies": [
+    { "name": "superpowers", "marketplace": "claude-plugins-official" },
+    { "name": "code-simplifier", "marketplace": "claude-plugins-official" }
+  ]
+}
