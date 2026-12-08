@@ -67,7 +67,7 @@ The predefined coding standards are in `plugins/software-build-tools/shared/codi
 | `node-typescript.md` | Backend: Node.js with TypeScript, controllers, services and repositories |
 | `python.md` | Python, used when asked |
 
-In `full-production-build`, once the plan is approved, Claude asks whether to use these standards, works out whether the project is frontend, backend, full stack or a script, and suggests a stack. You can accept the suggestion, pick an alternative or type your own. The chosen standards are copied into the project as `docs/coding-standards.md`, so they stay readable without the plugin, and every later command follows them without asking again.
+At the start of a new project, `quick-build`, `standard-build` and `full-production-build` always ask which stack to use before writing any code. Claude works out whether the project is frontend, backend, full stack or a script, then offers its recommended stack first, one or two alternatives, and "Let Claude decide". You can also type your own. `standard-build` and `full-production-build` also ask whether to use these standards, then copy the chosen standards into the project as `docs/coding-standards.md`, so they stay readable without the plugin. In an existing project, the commands follow the stack and standards already in use and do not ask again.
 
 To add another language or framework, add a file to `coding-standards/` in the same format, then add it to the tables in `coding-standards/stacks.md`.
 

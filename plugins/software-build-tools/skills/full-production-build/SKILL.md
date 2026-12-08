@@ -25,7 +25,12 @@ Then load superpowers:writing-plans and write the plan, broken into features. Ea
 
 ## Phase 2. Choose the stack and coding standards
 
-Read `${CLAUDE_PLUGIN_ROOT}/shared/coding-standards/stacks.md` and follow "Choosing the standards for a new project": ask whether to use the predefined standards, work out whether this is a frontend, backend, full stack or script, suggest a stack, and record the choice in `docs/coding-standards.md` and the project's `CLAUDE.md`. If the plan changes because of the stack chosen, update it before moving on.
+Read `${CLAUDE_PLUGIN_ROOT}/shared/coding-standards/stacks.md` and follow "New project or existing project".
+
+- For a new project, follow "Asking about the stack at the start of a new project" in full: suggest a stack with the standards question alongside it, then record the choice in `docs/coding-standards.md` and the project's `CLAUDE.md`.
+- For a major feature in an existing project, follow "Using the standards in an existing project" and do not ask about the stack.
+
+If the plan changes because of the stack chosen, update it before moving on.
 
 ## Phase 3. Set up the project
 
