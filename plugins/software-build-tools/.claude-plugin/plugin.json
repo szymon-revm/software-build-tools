@@ -1,6 +1,6 @@
 {
   "name": "software-build-tools",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Build and test commands: quick-build, standard-build, full-production-build, add-feature, setup-ci, implement-tests and run-tests",
   "author": {
     "name": "Szymon Osipowicz"
